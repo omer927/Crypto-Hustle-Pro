@@ -1,0 +1,49 @@
+.body {
+	background-color: rgb(28, 25, 44);
+}
+
+.icons {
+	padding-right: 10px;
+	width: 60px;
+	height: 60px;
+}
+
+.ul {
+	list-style: none;
+	margin: 25px 50px 75px 30px;
+}
+
+li.main-list {
+	padding: 25px;
+	border-bottom: solid 3px white;
+	font-size: larger;
+	text-decoration: none;
+	list-style: none;
+	list-style-type: none;
+}
+
+.whole-page {
+	padding: 50px;
+	text-align: center;
+	background: black;
+	color: white;
+}
+
+.sidenav {
+	height: 100%;
+	width: 25%;
+	position: fixed;
+	top: 0;
+	left: 0;
+	bottom: 0;
+	background-color: #232323;
+	padding-top: 15px;
+	padding-bottom: 15px;
+	padding-left: 10px;
+	padding-right: 10px;
+	overflow-y: scroll;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	line-height: 50px;
+}
