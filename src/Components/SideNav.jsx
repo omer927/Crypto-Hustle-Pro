@@ -1,6 +1,3 @@
-import CryptoNews from "./CryptoNews"
-
-
 export default function SideNav() {
 	return (
 		<div className="sidenav">
